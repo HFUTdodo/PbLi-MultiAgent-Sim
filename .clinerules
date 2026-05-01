@@ -1,0 +1,13 @@
+# [Context] 
+Project: Multi-Agent Simulation for Deuterium Permeation in Pb-Li.
+Domain: Nuclear Fusion Materials, PDE Solving, Automated Reporting.
+
+# [Environment Rules]
+- Default Python path: `D:\ProgramData\anaconda3\python.exe`
+- Terminal Encoding: GBK. (Bypass decoding errors silently).
+- DO NOT use `where` or `dir` to search for python/pip.
+
+# [Behavior Constraints]
+- **Physics-Informed Generation**: When modifying PDE parameters, ensure mass conservation. 
+- **PPT Generation**: STRICTLY use `python-pptx` native Shapes/Tables. NO BITMAPS allowed for data plots.
+- **Error Handling**: Implement self-healing via `pip install` for `ModuleNotFoundError` silently.
